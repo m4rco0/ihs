@@ -1,0 +1,246 @@
+==> Threads utilizados até a primeira flag:
+=> Antes das msg:
+	[New LWP 27210]
+	[New LWP 27211]
+	[New LWP 27212]
+	[New LWP 27213]
+	[New LWP 27214]
+	[New LWP 27215]
+	[New LWP 27216]
+	[New LWP 27217]
+	[New LWP 27218]
+	[New LWP 27219]
+	[New LWP 27220]
+	[New LWP 27221]
+	[New LWP 27222]
+	[New LWP 27223]
+	[New LWP 27224]
+	[New LWP 27225]
+	[New LWP 27226]
+	[New LWP 27227]
+	[New LWP 27228]
+	[New LWP 27229]
+	[New LWP 27230]
+	[New LWP 27231]
+	[New LWP 27232]
+	[New LWP 27233]
+	[New LWP 27234]
+	[New LWP 27235]
+	[New LWP 27236]
+	[New LWP 27237]
+	[New LWP 27238]
+	[New LWP 27239]
+	[New LWP 27240]
+	[New LWP 27241]
+	[New LWP 27242]
+	[New LWP 27243]
+	[New LWP 27244]
+	[New LWP 27245]
+	[New LWP 27246]
+	[New LWP 27247]
+	[New LWP 27248]
+	[New LWP 27249]
+	[New LWP 27250]
+	[New LWP 27251]
+	[New LWP 27252]
+
+=> Começando as perguntas:
+Qual é o seu primeiro nome?
+[LWP 27252 exited]
+
+ o seu número de matrícula?
+[LWP 27256 exited]
+
+
+202200092520
+[New LWP 27261]
+
+
+
+=> Thread acabou após a img ascii:
+
+
+                                  ###
+                                ######
+                              #########
+                            ############
+                          ##############
+                        #################
+                      ####################
+                   #######################
+                  ########################
+                ##########################
+               #############################
+             ###############################
+             ################################
+              ###############################
+               ###############################
+                ###############################             ###
+                 ###############################         ######
+                 ###############################==     ########
+                  ############################====###########
+                  ########################=====############
+                   ####################====############
+                    #################===###########
+                     ############=====###########_
+                     ##########===###########    |
+                      #######===##########        \_
+                      ###====###########            \_
+                      #===##########     ##           \
+                      ==##########      ####       ##  |
+                     ##########          #############  \
+                  ##########              ####/------\   \
+                ##########            #     #/        \   |
+            ###########|        _____##     /   ____---|  |
+           #########   |     ##|======\    |----  0   /   |      #
+           #######     |      /========\    \        /    \      #
+            ###       _|     /==========|    \______/      |    ##      ________
+            ##        |     |===========|           ########### ##      |      |
+                      |    /============|     ####  ##### #######       |      |
+                      |   |=============|    ###### ###-   | ###        |      |
+                      |   ||============|   ###########    |            |      |
+                      |   ||\===========|  ###   #####     |            |######|
+                      |   || \=========/   ##    ## ##     |            |######|
+                      |   ||  \=======/   ##    _     _    |             \####/
+                      |   ||   \_____/    ##   |-------|   |              \##/
+                      |   ||              ##   |--___--|   |               ||
+                      |   ||          #  ##    \       /   |               ||
+                      |   ||          #  ##               |                ||
+                      |   \\          ####                |                ||
+                      |    ||                            |                 ||
+                      |    ||                            |             _-__||
+                       |   ||                           |             /__/ ||
+                        |  ||                          /             /__|_/  \
+                         \ \/                         /             /|__|/    \
+                          \                          /              |  |/______\
+                           \                       /                |  |
+                            \_                    |                 /  |
+                              \                   \                /  /
+                               \__________________/\____----_     /  /
+                                 \______________________\     \__/  /
+                                  \    |     |       |   \-_       /
+                                   \    \   / \     /\    \ \_____/
+                                    \    \_/   \___/  \__/ \
+                                     \     \   |   |      \ \
+                                     |\    |    |   \     | |
+                                     | \   |    |    |   /  |
+                                    /  |   \_    \   |   |  \
+                                   |  /\     \   |   |   |   \
+                                  /  | |     |   |   \   |    \
+                                 /  /  |      \   \   |  |    |
+                               /  /   |       \   \   | |     |
+                             /  /  __|____    \  |   |  |     |
+                            /  /  /       \   \   \ /   |     |
+                           |  |  /  -_--_  \   \   |    |     |
+                            \  \/  / |  _\__\_  \_______|     \
+                             \    /  |           \     /      |
+                              \__/   |            \   /       |
+                                     |             \_/       /
+                                     |                       |
+                                     |                       |
+                                     |                       |
+                                     |                       |
+                                     |_______________________|
+                                         | |           | |
+                                         | |           | |
+                                         \ \           \ \
+                                         | |           | |
+                                         |/            |/
+                                         ||            \__
+                                         \__
+
+[LWP 27261 exited]
+[New LWP 27262]
+
+=> Thread do texto
+                              Estamos há [LWP 27262 exited]
+[New LWP 27263]
+978 dia(s) sem ser hackeados ಠ_ಠ[LWP 27263 exited]
+
+[New LWP 27292]
+Olá [LWP 27292 exited]
+
+[New LWP 27293]
+marco, eu sou Bru, o seu software favorito. Este desafio consiste em responder corretamente as 3 perguntas que virão...
+
+[LWP 27293 exited]
+[New LWP 27298]
+VOCÊ ESTÁ PREPARADO? [S(im)/N(ão)/T(alvez)] [LWP 27298 exited]
+S
+[New LWP 27305]
+1. Qual é o significado em inglês da sigla URNOB?
+[LWP 27305 exited]
+
+
+=> Temos que a thread do URNO é 27305 peelo menos da pergunta
+
+
+==> Todos threads utilizados até a primeira pergunta:
+
+
+  Id   Target Id             Frame 
+* 1    LWP 27206 "URNOB.elf" 0x00000000007fea5a in ?? ()
+  2    LWP 27210 "URNOB.elf" 0x0000000000826509 in ?? ()
+  3    LWP 27211 "URNOB.elf" 0x0000000000826509 in ?? ()
+  4    LWP 27212 "URNOB.elf" 0x0000000000826509 in ?? ()
+  5    LWP 27213 "URNOB.elf" 0x0000000000826509 in ?? ()
+  6    LWP 27214 "URNOB.elf" 0x0000000000826509 in ?? ()
+  7    LWP 27215 "URNOB.elf" 0x0000000000826509 in ?? ()
+  8    LWP 27216 "URNOB.elf" 0x0000000000826509 in ?? ()
+  9    LWP 27217 "URNOB.elf" 0x0000000000826509 in ?? ()
+  10   LWP 27218 "URNOB.elf" 0x0000000000826509 in ?? ()
+  11   LWP 27219 "URNOB.elf" 0x0000000000826509 in ?? ()
+  12   LWP 27220 "URNOB.elf" 0x0000000000826509 in ?? ()
+  13   LWP 27221 "URNOB.elf" 0x0000000000826509 in ?? ()
+  14   LWP 27222 "URNOB.elf" 0x0000000000826509 in ?? ()
+  15   LWP 27223 "URNOB.elf" 0x0000000000826509 in ?? ()
+  16   LWP 27224 "URNOB.elf" 0x0000000000826509 in ?? ()
+  17   LWP 27225 "URNOB.elf" 0x0000000000826509 in ?? ()
+  18   LWP 27226 "URNOB.elf" 0x0000000000826509 in ?? ()
+  19   LWP 27227 "URNOB.elf" 0x0000000000826509 in ?? ()
+  20   LWP 27228 "URNOB.elf" 0x0000000000826509 in ?? ()
+  21   LWP 27229 "URNOB.elf" 0x0000000000826509 in ?? ()
+  22   LWP 27230 "URNOB.elf" 0x0000000000826509 in ?? ()
+  23   LWP 27231 "URNOB.elf" 0x0000000000826509 in ?? ()
+  24   LWP 27232 "URNOB.elf" 0x0000000000826509 in ?? ()
+  25   LWP 27233 "URNOB.elf" 0x0000000000826509 in ?? ()
+  26   LWP 27234 "URNOB.elf" 0x0000000000826509 in ?? ()
+  27   LWP 27235 "URNOB.elf" 0x0000000000826509 in ?? ()
+  28   LWP 27236 "URNOB.elf" 0x0000000000826509 in ?? ()
+  29   LWP 27237 "URNOB.elf" 0x0000000000826509 in ?? ()
+  30   LWP 27238 "URNOB.elf" 0x0000000000826509 in ?? ()
+  31   LWP 27239 "URNOB.elf" 0x0000000000826509 in ?? ()
+  32   LWP 27240 "URNOB.elf" 0x0000000000826509 in ?? ()
+  33   LWP 27241 "URNOB.elf" 0x0000000000826509 in ?? ()
+  34   LWP 27242 "URNOB.elf" 0x0000000000826509 in ?? ()
+  35   LWP 27243 "URNOB.elf" 0x0000000000826509 in ?? ()
+  36   LWP 27244 "URNOB.elf" 0x0000000000826509 in ?? ()
+  37   LWP 27245 "URNOB.elf" 0x0000000000826509 in ?? ()
+  38   LWP 27246 "URNOB.elf" 0x0000000000826509 in ?? ()
+  39   LWP 27247 "URNOB.elf" 0x0000000000826509 in ?? ()
+  40   LWP 27248 "URNOB.elf" 0x0000000000826509 in ?? ()
+  41   LWP 27249 "URNOB.elf" 0x0000000000826509 in ?? ()
+  42   LWP 27250 "URNOB.elf" 0x0000000000826509 in ?? ()
+  43   LWP 27251 "URNOB.elf" 0x0000000000826509 in ?? ()
+
+==> Strings do programa:
+
+> $ strings URNOB.elf | grep -i "URNOB\|unit\|network\|nucleu"                                                                                                                                                      
+/URNOB.hH
+organizationalUnitName
+xts data unit is too large
+Machine is not on the network
+Name not unique on network
+Network is down
+Network is unreachable
+/etc/networks
+Network dropped connection on reset
+networks
+
+m4rco0@kaskafta ~/Downloads 
+> $ strings URNOB.elf | grep -A2 -B2 "URNOB"                                                                                                                                                                        
+D$0I
+POST 
+/URNOB.hH
+HTTP/1.1
+tml 
